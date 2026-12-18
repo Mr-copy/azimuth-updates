@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "applicationId": "ru.azimut.driverassistant",
-  "versionCode": 89,
-  "versionName": "0.56.29",
-  "sizeBytes": 76404313,
-  "sha256": "fb21fcf765b86df8923e30a05d80059c6217f4793ee8413993934aa273d92417"
+  "versionCode": 92,
+  "versionName": "0.56.32",
+  "sizeBytes": 76893529,
+  "sha256": "2b387cf90ca1e7334fc93752f59ef0bcadfc87713f24a4f7b130fed8100906fa"
 }
